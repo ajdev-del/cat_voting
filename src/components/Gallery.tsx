@@ -48,16 +48,7 @@ export function Gallery() {
       {!import.meta.env.VITE_CAT_API_KEY && (
         <div className="mb-8 p-4 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg">
           <p className="text-yellow-800 dark:text-yellow-200">
-            <strong>API Key Required:</strong> To use this app, you need to get a free API key from{' '}
-            <a
-              href="https://thecatapi.com/signup"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:no-underline"
-            >
-              TheCatAPI
-            </a>{' '}
-            and add it to your environment variables as <code>VITE_CAT_API_KEY</code>.
+            <strong>API Key Required: </strong> check the API configration
           </p>
         </div>
       )}
